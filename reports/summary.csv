@@ -1,0 +1,15 @@
+﻿hotel,market_segment,Бронирований,"Доля отмен, %","Средняя цена, €",Без отмены,Отменено
+City Hotel,Aviation,227,19.82,100.17,182,45
+City Hotel,Complementary,513,11.11,2.75,456,57
+City Hotel,Corporate,2227,11.85,82.69,1963,264
+City Hotel,Direct,5559,16.41,120.85,4647,912
+City Hotel,Groups,2635,33.78,84.75,1745,890
+City Hotel,Offline TA/TO,7271,17.34,87.28,6010,1261
+City Hotel,Online TA,34994,36.06,119.78,22376,12618
+City Hotel,Undefined,2,100.0,15.0,0,2
+Resort Hotel,Complementary,189,16.4,3.87,158,31
+Resort Hotel,Corporate,1985,12.39,51.84,1739,246
+Resort Hotel,Direct,6245,13.21,112.78,5420,825
+Resort Hotel,Groups,2306,19.3,63.61,1861,445
+Resort Hotel,Offline TA/TO,6618,12.12,75.71,5816,802
+Resort Hotel,Online TA,16624,33.85,114.78,10997,5627
